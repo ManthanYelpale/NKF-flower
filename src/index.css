@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #f0e6e0 0%, #e8ddf5 50%, #dce8f0 100%);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Flower animations */
+@keyframes bloomPetal {
+  0% {
+    transform: scale(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+    opacity: 1;
+  }
+}
+
+@keyframes floatDelicate {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-15px) translateX(5px);
+  }
+  50% {
+    transform: translateY(-25px) translateX(-5px);
+  }
+  75% {
+    transform: translateY(-15px) translateX(5px);
+  }
+}
+
+@keyframes shimmer {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.flower-bloom {
+  animation: bloomPetal 1.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.float-gentle {
+  animation: floatDelicate 6s ease-in-out infinite;
+}
+
+.shimmer {
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Gradient overlays */
+.gradient-soft {
+  background: linear-gradient(135deg, rgba(255, 228, 225, 0.5), rgba(230, 213, 255, 0.5));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f0ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e6d5ff;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4c5e8;
+}
+
+/* Text selections */
+::selection {
+  background-color: #ffd7e0;
+  color: #5a3a3a;
+}
+
+/* Smooth transitions */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* Card hover effects */
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-lg hover:scale-105;
+}
+
+/* Text animations */
+.text-shimmer {
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4, #ffecd2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s ease-in-out infinite;
+}
