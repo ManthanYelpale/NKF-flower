@@ -12,12 +12,12 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <div className="relative w-10 h-10 flex items-center justify-center">
-                <div className="absolute inset-0 bg-gradient-to-br from-rose-500 to-red-500 rounded-full opacity-60"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-emerald-700 to-green-900 rounded-full opacity-60"></div>
                 <span className="relative text-lg font-bold font-display text-white">NKJ</span>
               </div>
               <div className="flex flex-col">
                 <span className="text-sm font-semibold font-display text-gray-900">NKJ</span>
-                <span className="text-xs text-rose-500">Crochet & Craft</span>
+                <span className="text-xs text-emerald-700">Crochet & Craft</span>
               </div>
             </div>
             <p className="text-gray-700 text-sm leading-relaxed font-medium">
@@ -31,7 +31,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {['Collections', 'Custom Orders', 'Gift Ideas', 'Special Occasions'].map((link) => (
                 <li key={link}>
-                  <a href="#" className="text-gray-700 text-sm hover:text-rose-500 transition-colors font-medium">
+                  <a href="#" className="text-gray-700 text-sm hover:text-emerald-700 transition-colors font-medium">
                     {link}
                   </a>
                 </li>
@@ -45,7 +45,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {['Crafting Process', 'Meet the Creator', 'Contact'].map((link) => (
                 <li key={link}>
-                  <a href="#" className="text-gray-700 text-sm hover:text-rose-500 transition-colors font-medium">
+                  <a href="#" className="text-gray-700 text-sm hover:text-emerald-700 transition-colors font-medium">
                     {link}
                   </a>
                 </li>
@@ -59,7 +59,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {['Contact Us', 'FAQs', 'Customization Guide', 'Care Tips'].map((link) => (
                 <li key={link}>
-                  <a href="#" className="text-gray-700 text-sm hover:text-rose-500 transition-colors font-medium">
+                  <a href="#" className="text-gray-700 text-sm hover:text-emerald-700 transition-colors font-medium">
                     {link}
                   </a>
                 </li>
@@ -84,7 +84,7 @@ export default function Footer() {
               <a
                 key={link}
                 href="#"
-                className="text-gray-700 text-sm hover:text-rose-500 transition-colors font-medium"
+                className="text-gray-700 text-sm hover:text-emerald-700 transition-colors font-medium"
               >
                 {link}
               </a>
@@ -107,7 +107,7 @@ export default function Footer() {
         {/* Decorative Elements */}
         <div className="mt-12 flex items-center justify-center gap-2 text-sm text-gray-600">
           <span>Made with</span>
-          <Flower2 size={20} className="text-rose-500 animate-pulse" />
+          <Flower2 size={20} className="text-emerald-600 animate-pulse" />
           <span>and passion in every petal</span>
         </div>
       </div>

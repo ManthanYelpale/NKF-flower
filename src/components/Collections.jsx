@@ -66,7 +66,7 @@ export default function Collections() {
       <div className="text-center mb-16 animate-fadeInUp">
         <h2 className="font-display text-4xl sm:text-5xl font-bold mb-4 text-gray-900">
           <span>Curated </span>
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-red-500">Collections</span>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-700 to-green-900">Collections</span>
         </h2>
         <p className="text-lg text-gray-700 max-w-2xl mx-auto font-medium">
           Explore our carefully curated bouquet collections. Interested in any? Contact us for details!
@@ -84,7 +84,7 @@ export default function Collections() {
             onMouseLeave={() => setHoveredCard(null)}
           >
             {/* Card Container */}
-            <div className="h-full rounded-3xl overflow-hidden bg-white border-2 border-gray-200 hover:border-rose-300 transition-all duration-300 shadow-lg hover:shadow-2xl">
+            <div className="h-full rounded-3xl overflow-hidden bg-white border-2 border-gray-200 hover:border-emerald-400 transition-all duration-300 shadow-lg hover:shadow-2xl">
               {/* Image Area */}
               <div className="relative h-64 overflow-hidden bg-gray-200">
                 <img
@@ -97,7 +97,7 @@ export default function Collections() {
 
               {/* Content */}
               <div className="p-6">
-                <h3 className="font-display text-2xl font-bold text-gray-900 mb-2 group-hover:text-rose-500 transition-all duration-300">
+                <h3 className="font-display text-2xl font-bold text-gray-900 mb-2 group-hover:text-emerald-700 transition-all duration-300">
                   {collection.name}
                 </h3>
 
@@ -129,7 +129,7 @@ export default function Collections() {
 
                 {/* Price and Contact Info */}
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-rose-500">
+                  <span className="text-2xl font-bold text-emerald-700">
                     {collection.price}
                   </span>
                   <span className="text-xs font-semibold text-gray-600 bg-gray-100 px-3 py-1 rounded-full">
@@ -143,9 +143,9 @@ export default function Collections() {
       </div>
 
       {/* Info Banner */}
-      <div className="mt-16 p-8 bg-gradient-to-r from-rose-100 to-pink-100 rounded-2xl border-2 border-rose-200 text-center">
+      <div className="mt-16 p-8 bg-gradient-to-r from-emerald-50 to-green-50 rounded-2xl border-2 border-emerald-200 text-center">
         <p className="text-gray-800 font-semibold text-lg mb-4">
-          💐 Love any of these bouquets? <span className="text-rose-600">Reach out to us!</span>
+          💐 Love any of these bouquets? <span className="text-emerald-700">Reach out to us!</span>
         </p>
         <p className="text-gray-700 max-w-2xl mx-auto">
           Each bouquet is handcrafted specially for you. Contact us with your preference and we'll create something beautiful!

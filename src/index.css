@@ -15,7 +15,7 @@ html {
 }
 
 body {
-  background: linear-gradient(135deg, #f0e6e0 0%, #e8ddf5 50%, #dce8f0 100%);
+  background: linear-gradient(135deg, #f5f1eb 0%, #e8e4dc 50%, #f0ece5 100%);
   font-family: 'Poppins', sans-serif;
 }
 
@@ -25,9 +25,11 @@ body {
     transform: scale(0) rotate(0deg);
     opacity: 0;
   }
+
   50% {
     transform: scale(1.1);
   }
+
   100% {
     transform: scale(1) rotate(360deg);
     opacity: 1;
@@ -35,24 +37,32 @@ body {
 }
 
 @keyframes floatDelicate {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px) translateX(0px);
   }
+
   25% {
     transform: translateY(-15px) translateX(5px);
   }
+
   50% {
     transform: translateY(-25px) translateX(-5px);
   }
+
   75% {
     transform: translateY(-15px) translateX(5px);
   }
 }
 
 @keyframes shimmer {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 0.8;
   }
+
   50% {
     opacity: 1;
   }
@@ -72,7 +82,7 @@ body {
 
 /* Gradient overlays */
 .gradient-soft {
-  background: linear-gradient(135deg, rgba(255, 228, 225, 0.5), rgba(230, 213, 255, 0.5));
+  background: linear-gradient(135deg, rgba(27, 67, 50, 0.1), rgba(34, 87, 60, 0.1));
 }
 
 /* Custom scrollbar */
@@ -81,26 +91,27 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f5f0ff;
+  background: #f5f1eb;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #e6d5ff;
+  background: #2d6a4f;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #d4c5e8;
+  background: #1b4332;
 }
 
 /* Text selections */
 ::selection {
-  background-color: #ffd7e0;
-  color: #5a3a3a;
+  background-color: #2d6a4f;
+  color: #ffffff;
 }
 
 /* Smooth transitions */
-button, a {
+button,
+a {
   transition: all 0.3s ease;
 }
 
@@ -116,4 +127,21 @@ button, a {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Decorative background flowers */
+@keyframes flowerFloat {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+.flower-float {
+  animation: flowerFloat 6s ease-in-out infinite;
 }

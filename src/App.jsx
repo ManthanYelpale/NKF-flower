@@ -16,7 +16,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="overflow-x-hidden bg-gradient-to-br from-stone-100 via-rose-100 to-purple-100">
+    <div className="overflow-x-hidden bg-[#fbf9f4] text-gray-900 font-sans">
       <Header scrollY={scrollY} />
       <Hero />
       <Collections />

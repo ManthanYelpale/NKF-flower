@@ -37,7 +37,7 @@ export default function Contact() {
       <div className="text-center mb-16 animate-fadeInUp">
         <h2 className="font-display text-4xl sm:text-5xl font-bold mb-4 text-gray-900">
           <span>Get in </span>
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-red-500">Touch</span>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-700 to-green-900">Touch</span>
         </h2>
         <p className="text-lg text-gray-800 max-w-2xl mx-auto font-medium">
           Have a special bouquet in mind? Reach out and let's create something beautiful for your special moment!
@@ -51,7 +51,7 @@ export default function Contact() {
           <div className="space-y-8">
             {/* Phone */}
             <div className="flex gap-4 group">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-rose-500 to-red-500 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-700 to-green-900 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
                 <Phone size={20} className="text-white" />
               </div>
               <div>
@@ -63,7 +63,7 @@ export default function Contact() {
 
             {/* Email */}
             <div className="flex gap-4 group">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-green-700 to-teal-800 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
                 <Mail size={20} className="text-white" />
               </div>
               <div>
@@ -75,7 +75,7 @@ export default function Contact() {
 
             {/* Location */}
             <div className="flex gap-4 group">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-pink-500 to-orange-500 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-teal-700 to-emerald-800 flex items-center justify-center flex-shrink-0 group-hover:shadow-lg transition-all shadow-md">
                 <MapPin size={20} className="text-white" />
               </div>
               <div>
@@ -95,7 +95,7 @@ export default function Contact() {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-12 h-12 rounded-full bg-white border-2 border-gray-200 flex items-center justify-center hover:bg-gradient-to-br hover:from-rose-500 hover:to-red-500 hover:text-white hover:border-rose-500 transition-all duration-300 shadow-md text-gray-700"
+                    className="w-12 h-12 rounded-full bg-white border-2 border-gray-200 flex items-center justify-center hover:bg-gradient-to-br hover:from-emerald-700 hover:to-green-900 hover:text-white hover:border-emerald-600 transition-all duration-300 shadow-md text-gray-700"
                     title={social.name}
                   >
                     <social.Icon size={20} />
@@ -106,7 +106,7 @@ export default function Contact() {
           </div>
 
           {/* Testimonial */}
-          <div className="mt-12 p-6 bg-rose-100 rounded-2xl border-2 border-rose-300">
+          <div className="mt-12 p-6 bg-emerald-50 rounded-2xl border-2 border-emerald-200">
             <p className="text-gray-800 font-semibold mb-4 italic">
               "Every bouquet from NKJ is a masterpiece. The passion and creativity shine through in every arrangement. Highly recommend!"
             </p>
@@ -130,7 +130,7 @@ export default function Contact() {
                 onChange={handleChange}
                 required
                 placeholder="Tell us your name"
-                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-rose-500 focus:outline-none focus:bg-white transition-all placeholder-gray-400 text-gray-900 font-medium"
+                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-emerald-600 focus:outline-none focus:bg-white transition-all placeholder-gray-400 text-gray-900 font-medium"
               />
             </div>
 
@@ -147,7 +147,7 @@ export default function Contact() {
                 onChange={handleChange}
                 required
                 placeholder="your@email.com"
-                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-rose-500 focus:outline-none focus:bg-white transition-all placeholder-gray-400 text-gray-900 font-medium"
+                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-emerald-600 focus:outline-none focus:bg-white transition-all placeholder-gray-400 text-gray-900 font-medium"
               />
             </div>
 
@@ -164,14 +164,14 @@ export default function Contact() {
                 required
                 placeholder="Tell us about your custom order or inquiry..."
                 rows="5"
-                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-rose-500 focus:outline-none focus:bg-white transition-all placeholder-gray-400 resize-none text-gray-900 font-medium"
+                className="w-full px-4 py-3 bg-gray-50 border-2 border-gray-200 rounded-xl focus:border-emerald-600 focus:outline-none focus:bg-white transition-all placeholder-gray-400 resize-none text-gray-900 font-medium"
               />
             </div>
 
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full py-3 bg-gradient-to-r from-rose-500 to-red-500 text-white font-semibold rounded-xl hover:shadow-lg hover:scale-105 transition-all duration-300 text-lg"
+              className="w-full py-3 bg-gradient-to-r from-emerald-800 to-green-900 text-white font-semibold rounded-xl hover:shadow-lg hover:scale-105 transition-all duration-300 text-lg"
             >
               {submitted ? '✓ Message Sent!' : 'Send Message'}
             </button>
