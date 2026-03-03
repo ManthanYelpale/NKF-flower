@@ -1,7 +1,7 @@
 {
-  "name": "njk-flower-boutique",
+  "name": "nkj-flower-boutique",
   "version": "1.0.0",
-  "description": "NJK Crochet and Craft - Flower Bouquet Shop",
+  "description": "NKJ Crochet and Craft - Flower Bouquet Shop",
   "type": "module",
   "scripts": {
     "dev": "vite",

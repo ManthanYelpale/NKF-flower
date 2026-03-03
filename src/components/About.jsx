@@ -62,7 +62,7 @@ export default function About() {
           </h2>
 
           <p className="text-lg text-gray-800 mb-6 leading-relaxed font-medium">
-            What began as a personal passion has blossomed into NJK Crochet and Craft. Every flower bouquet we create is a testament to dedication, creativity, and an unwavering love for beauty.
+            What began as a personal passion has blossomed into NKJ Crochet and Craft. Every flower bouquet we create is a testament to dedication, creativity, and an unwavering love for beauty.
           </p>
 
           <p className="text-base text-gray-700 mb-8 leading-relaxed">
